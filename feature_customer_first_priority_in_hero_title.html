@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devdatta Opticals | Spectacles from ₹499 &amp; Blue Block Combos from ₹799 — Katraj Square</title>
+
+  <!-- Google Fonts: Cormorant Garamond for editorial display & Plus Jakarta Sans for clean UI/body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F2',
+            alabaster: '#F3EFE8',
+            espresso: '#1C1917',
+            charcoal: '#2E2926',
+            muted: '#665F59',
+            optical: '#165B63',
+            opticalDark: '#0F4349',
+            opticalSoft: '#E6F1F2',
+            goldAccent: '#B58938'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          },
+          boxShadow: {
+            editorial: '0 20px 50px -15px rgba(28, 25, 23, 0.08)',
+            card: '0 10px 30px -10px rgba(28, 25, 23, 0.06)',
+            float: '0 14px 32px -8px rgba(22, 91, 99, 0.22)'
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-ivory text-espresso font-sans antialiased selection:bg-opticalSoft selection:text-opticalDark">
+
+  <!-- Toast / Status Notification Banner (replaces browser alerts) -->
+  <div id="toast-banner" role="status" aria-live="polite"
+       class="fixed bottom-5 right-5 z-50 max-w-sm transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="flex items-center gap-3 rounded-2xl bg-espresso text-ivory px-4 py-3.5 shadow-xl border border-white/10">
+      <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-optical text-white">
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+      </span>
+      <p id="toast-message" class="text-sm font-medium leading-snug">Copied to clipboard</p>
+    </div>
+  </div>
+
+  <!-- 1. Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 w-full bg-ivory/90 backdrop-blur-md border-b border-espresso/10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 sm:h-20 items-center justify-between gap-3">
+        <!-- Brand Wordmark -->
+        <a href="#top" class="flex items-center gap-2.5 rounded-xl focus:outline-none focus:ring-2 focus:ring-optical">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-optical text-ivory shadow-sm">
+            <!-- Inline SVG Optical Frame Emblem -->
+            <svg class="h-5 w-5" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="8" cy="14" r="5" />
+              <circle cx="20" cy="14" r="5" />
+              <path d="M13 14h2" stroke-linecap="round" />
+              <path d="M3 13H1.5M26.5 13H25" stroke-linecap="round" />
+            </svg>
+          </span>
+          <div>
+            <span class="block font-serif text-xl sm:text-2xl font-bold tracking-tight text-espresso leading-none">
+              Devdatta Opticals
+            </span>
+            <span class="block text-[11px] font-medium tracking-wide text-muted mt-0.5">
+              Katraj Square • Pune
+            </span>
+          </div>
+        </a>
+        <!-- Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-charcoal">
+          <a href="#highlights" class="hover:text-optical transition-colors py-2">Offers &amp; Pricing</a>
+          <a href="#brands-lenses" class="hover:text-optical transition-colors py-2">Brands &amp; Lenses</a>
+          <a href="#spectacles-diagram" class="hover:text-optical transition-colors py-2">Spectacles Guide</a>
+          <a href="#visit-us" class="hover:text-optical transition-colors py-2">Visit Us</a>
+        </nav>
+
+        <!-- Quick Call / Directions CTA -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <a href="tel:7030910707"
+             class="hidden sm:inline-flex items-center gap-2 rounded-full border border-espresso/15 bg-white px-3.5 py-2 text-xs sm:text-sm font-semibold text-espresso hover:border-optical hover:text-optical transition-all">
+            <svg class="h-4 w-4 text-optical" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            <span>7030910707</span>
+          </a>
+
+          <a href="#visit-us"
+             class="inline-flex items-center gap-1.5 rounded-full bg-optical px-4 py-2.5 text-xs sm:text-sm font-semibold text-white shadow-float hover:bg-opticalDark transition-all">
+            <span>Call &amp; Directions</span>
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. Hero Section -->
+    <section class="relative overflow-hidden pt-10 pb-14 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24">
+      <!-- Subtle decorative optical rings in background -->
+      <div aria-hidden="true" class="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full border border-optical/10 bg-opticalSoft/40"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute bottom-0 -left-24 h-64 w-64 rounded-full border border-goldAccent/15 bg-alabaster"></div>
+
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Hero Left Column: Value Proposition & Price Callouts -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2 rounded-full bg-alabaster border border-espresso/10 px-3.5 py-1.5 text-xs font-medium text-charcoal">
+              <span class="h-2 w-2 rounded-full bg-optical"></span>
+              <span>Katraj Square • Near Katraj Bhaji Mandai • Bhalerao Building</span>
+              <span aria-hidden="true">•</span>
+              <span class="font-semibold text-opticalDark">Free Eye Testing</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-espresso leading-[1.08]">
+              Customer is a first priority of our shop — <span class="italic text-optical">Devdatta Opticals</span>.
+            </h1>
+
+            <p class="text-base sm:text-lg text-muted max-w-2xl leading-relaxed">
+              Enjoy <strong class="font-semibold text-opticalDark">free eye testing</strong> in-store along with everyday spectacles from <strong class="font-semibold text-espresso">₹499</strong>, blue block glasses with spectacles from <strong class="font-semibold text-espresso">₹799</strong>, signature frames from <strong class="font-semibold text-espresso">Ray-Ban</strong> &amp; <strong class="font-semibold text-espresso">Vogue</strong>, and precision lenses from <strong class="font-semibold text-espresso">Kodak</strong>, <strong class="font-semibold text-espresso">Zeiss</strong> &amp; <strong class="font-semibold text-espresso">Crizal</strong> at Katraj Square.
+            </p>
+
+            <!-- Price & Free Eye Testing Callout Badges -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-1">
+              <div class="flex items-center justify-between rounded-2xl bg-optical text-white p-4 shadow-card">
+                <div>
+                  <span class="block text-[11px] font-bold uppercase tracking-wider text-opticalSoft">In-Store Checkup</span>
+                  <span class="font-serif text-2xl sm:text-3xl font-bold text-white">FREE</span>
+                  <span class="block text-xs text-opticalSoft mt-0.5">Complimentary eye testing</span>
+                </div>
+                <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/15 text-white font-semibold text-xs">
+                  01
+                </span>
+              </div>
+
+              <div class="flex items-center justify-between rounded-2xl bg-white border border-espresso/10 p-4 shadow-card">
+                <div>
+                  <span class="block text-[11px] font-semibold uppercase tracking-wider text-muted">Spectacles From</span>
+                  <span class="font-serif text-2xl sm:text-3xl font-bold text-espresso">₹499</span>
+                  <span class="block text-xs text-muted mt-0.5">Everyday eyewear</span>
+                </div>
+                <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-alabaster text-optical font-semibold text-xs">
+                  02
+                </span>
+              </div>
+
+              <div class="flex items-center justify-between rounded-2xl bg-opticalSoft/70 border border-optical/25 p-4 shadow-card">
+                <div>
+                  <span class="block text-[11px] font-semibold uppercase tracking-wider text-opticalDark">Blue Block + Frame</span>
+                  <span class="font-serif text-2xl sm:text-3xl font-bold text-opticalDark">₹799</span>
+                  <span class="block text-xs text-charcoal/80 mt-0.5">Screen-comfort combo</span>
+                </div>
+                <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-optical text-white font-semibold text-xs">
+                  03
+                </span>
+              </div>
+            </div>
+
+            <!-- Primary Actions -->
+            <div class="flex flex-col sm:flex-row sm:items-center gap-3.5 pt-2">
+              <a href="#brands-lenses"
+                 class="inline-flex items-center justify-center gap-2 rounded-full bg-espresso px-6 py-3.5 text-sm font-semibold text-ivory hover:bg-charcoal transition-all shadow-md">
+                <span>Explore Frames &amp; Lenses</span>
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+
+              <a href="https://share.google/CHk6ybQL42zEWCcun"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Google location link for Devdatta Opticals at Katraj Square"
+                 class="inline-flex items-center justify-center gap-2 rounded-full border border-espresso/20 bg-white px-6 py-3.5 text-sm font-semibold text-espresso hover:border-optical hover:text-optical transition-all">
+                <svg class="h-4 w-4 text-optical" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span>Google Location — Devdatta Opticals</span>
+              </a>
+            </div>
+
+            <!-- Direct Phone Strip -->
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-2 pt-2 text-xs sm:text-sm text-muted">
+              <span class="font-medium text-espresso">Direct Desk:</span>
+              <a href="tel:7030910707" class="font-semibold text-optical hover:underline">7030910707</a>
+              <span aria-hidden="true">•</span>
+              <a href="tel:9156121717" class="font-semibold text-optical hover:underline">9156121717</a>
+            </div>
+          </div>
+
+          <!-- Hero Right Column: Interactive Visual Showcase Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-white border border-espresso/10 p-5 sm:p-6 shadow-editorial">
+              <div class="flex items-center justify-between gap-2 pb-4 border-b border-espresso/10">
+                <div>
+                  <span class="text-xs font-semibold uppercase tracking-wider text-optical">Boutique Showcase</span>
+                  <h2 id="showcase-title" class="font-serif text-2xl font-semibold text-espresso mt-0.5">
+                    Signature &amp; Everyday Eyewear
+                  </h2>
+                </div>
+                <span class="rounded-full bg-alabaster px-3 py-1 text-xs font-semibold text-charcoal">
+                  In-Store Fitting
+                </span>
+              </div>
+
+              <!-- Interactive Frame/Lens Preview Stage with Inline SVG -->
+              <div id="showcase-stage"
+                   class="my-5 rounded-2xl bg-gradient-to-br from-alabaster via-ivory to-opticalSoft/60 border border-espresso/10 p-6 flex flex-col items-center justify-center min-h-[210px] text-center transition-all">
+                <svg id="showcase-svg" class="w-full max-w-[270px] h-28 text-espresso transition-transform duration-300" viewBox="0 0 300 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Subtle lens light reflection lines -->
+                  <line x1="68" y1="36" x2="94" y2="72" stroke="#165B63" stroke-width="2" stroke-linecap="round" opacity="0.35" />
+                  <line x1="80" y1="34" x2="102" y2="64" stroke="#165B63" stroke-width="1.5" stroke-linecap="round" opacity="0.25" />
+                  <line x1="196" y1="36" x2="222" y2="72" stroke="#165B63" stroke-width="2" stroke-linecap="round" opacity="0.35" />
+                  <line x1="208" y1="34" x2="230" y2="64" stroke="#165B63" stroke-width="1.5" stroke-linecap="round" opacity="0.25" />
+                  <!-- Left Rim -->
+                  <rect x="44" y="26" width="88" height="58" rx="18" stroke="currentColor" stroke-width="5.5" fill="#165B63" fill-opacity="0.06" />
+                  <!-- Right Rim -->
+                  <rect x="168" y="26" width="88" height="58" rx="18" stroke="currentColor" stroke-width="5.5" fill="#165B63" fill-opacity="0.06" />
+                  <!-- Bridge -->
+                  <path d="M132 48C141 41 159 41 168 48" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
+                  <!-- Temple Hinges / Endpieces -->
+                  <path d="M22 44H44M256 44H278" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" />
+                  <!-- Gold accent pin -->
+                  <circle cx="36" cy="44" r="2.2" fill="#B58938" />
+                  <circle cx="264" cy="44" r="2.2" fill="#B58938" />
+                </svg>
+
+                <p id="showcase-caption" class="text-sm font-medium text-charcoal mt-2">
+                  Ray-Ban &amp; Vogue frames paired with Kodak, Zeiss &amp; Crizal lenses
+                </p>
+                <p id="showcase-price" class="text-xs font-semibold text-optical mt-1">
+                  Spectacles from ₹499 • Blue Block combos from ₹799
+                </p>
+              </div>
+
+              <!-- Quick Mode Switcher Buttons -->
+              <div class="grid grid-cols-3 gap-2">
+                <button type="button" data-showcase="frames"
+                        class="showcase-btn rounded-xl bg-optical text-white px-3 py-2 text-xs font-semibold transition-all">
+                  Frames ₹499+
+                </button>
+                <button type="button" data-showcase="blueblock"
+                        class="showcase-btn rounded-xl bg-alabaster text-charcoal hover:bg-opticalSoft px-3 py-2 text-xs font-semibold transition-all">
+                  Blue Block ₹799+
+                </button>
+                <button type="button" data-showcase="brands"
+                        class="showcase-btn rounded-xl bg-alabaster text-charcoal hover:bg-opticalSoft px-3 py-2 text-xs font-semibold transition-all">
+                  Ray-Ban &amp; Zeiss
+                </button>
+              </div>
+
+              <div class="mt-4 pt-4 border-t border-espresso/10 flex items-center justify-between text-xs text-muted">
+                <span>Bhalerao Building, Katraj Square</span>
+                <a href="#appointment-form" class="font-semibold text-optical hover:underline">Book Fitting →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Value & Pricing Highlights Strip -->
+    <section id="highlights" class="bg-alabaster border-y border-espresso/10 py-12 sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-8 sm:mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-optical">Free Eye Testing • Transparent Pricing &amp; Craft</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">
+            Free eye testing &amp; thoughtful eyewear for every budget
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+          <!-- Highlight 0: Free Eye Testing -->
+          <article class="rounded-2xl bg-white border-2 border-optical/35 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-optical text-white mb-4">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-optical">In-Store Service</p>
+              <h3 class="font-serif text-2xl font-bold text-espresso mt-1">Free Eye Testing</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Get your eye testing done completely free at Devdatta Opticals before picking your spectacles or lenses.
+              </p>
+            </div>
+            <span class="inline-block mt-4 text-xs font-bold text-opticalDark">Zero Testing Fee</span>
+          </article>
+
+          <!-- Highlight 1 -->
+          <article class="rounded-2xl bg-white border border-espresso/10 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-opticalSoft text-optical mb-4">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted">Starting Price</p>
+              <h3 class="font-serif text-2xl font-bold text-espresso mt-1">Spectacles from ₹499</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Accessible, reliable spectacles for students, seniors, and everyday wear without compromising comfort.
+              </p>
+            </div>
+            <span class="inline-block mt-4 text-xs font-semibold text-optical">Value Collection</span>
+          </article>
+
+          <!-- Highlight 2 -->
+          <article class="rounded-2xl bg-white border border-optical/30 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-optical text-white mb-4">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-optical">Digital Protection</p>
+              <h3 class="font-serif text-2xl font-bold text-espresso mt-1">Blue Block from ₹799</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Complete blue block glasses with spectacles starting at ₹799 to help reduce eye strain from phones, laptops, and LED lights.
+              </p>
+            </div>
+            <span class="inline-block mt-4 text-xs font-semibold text-opticalDark">Popular Combo</span>
+          </article>
+
+          <!-- Highlight 3 -->
+          <article class="rounded-2xl bg-white border border-espresso/10 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-alabaster text-espresso border border-espresso/10 mb-4">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+              </div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted">Iconic Frames</p>
+              <h3 class="font-serif text-2xl font-bold text-espresso mt-1">Ray-Ban &amp; Vogue</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Branded spectacle frames crafted for timeless silhouette, balanced weight, and lasting durability.
+              </p>
+            </div>
+            <span class="inline-block mt-4 text-xs font-semibold text-charcoal">Designer &amp; Classic</span>
+          </article>
+
+          <!-- Highlight 4 -->
+          <article class="rounded-2xl bg-white border border-espresso/10 p-6 shadow-card flex flex-col justify-between">
+            <div>
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-opticalSoft text-optical mb-4">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+              </div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-muted">Precision Optics</p>
+              <h3 class="font-serif text-2xl font-bold text-espresso mt-1">Kodak, Zeiss &amp; Crizal</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Trusted branded lenses engineered for crisp optical clarity, anti-reflective coatings, and UV/blue-light care.
+              </p>
+            </div>
+            <span class="inline-block mt-4 text-xs font-semibold text-optical">Verified Lens Partners</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Branded Frames & Lens Partners Section -->
+    <section id="brands-lenses" class="py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-optical">Curated Catalogue</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">
+              Branded Spectacle Frames &amp; Lens Partners
+            </h2>
+            <p class="text-muted text-sm sm:text-base mt-2 max-w-2xl">
+              Switch between our spectacle frame collections and precision lens partners to see what fits your vision and lifestyle best.
+            </p>
+          </div>
+
+          <!-- Interactive Filter Tabs -->
+          <div role="tablist" aria-label="Filter Frames and Lenses"
+               class="inline-flex flex-wrap rounded-2xl bg-alabaster p-1.5 border border-espresso/10 self-start">
+            <button type="button" role="tab" aria-selected="true" data-filter="all"
+                    class="filter-tab rounded-xl bg-espresso text-ivory px-4 py-2 text-xs sm:text-sm font-semibold transition-all">
+              All Offerings
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="frames"
+                    class="filter-tab rounded-xl text-charcoal hover:text-espresso px-4 py-2 text-xs sm:text-sm font-semibold transition-all">
+              Spectacle Frames
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="lenses"
+                    class="filter-tab rounded-xl text-charcoal hover:text-espresso px-4 py-2 text-xs sm:text-sm font-semibold transition-all">
+              Branded Lenses
+            </button>
+          </div>
+        </div>
+
+        <!-- Cards Grid -->
+        <div id="catalogue-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Frame Card 1: Everyday & Value Spectacles -->
+          <article data-category="frames"
+                   class="catalogue-card rounded-3xl bg-white border border-espresso/10 p-6 shadow-card hover:border-optical/40 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="rounded-full bg-alabaster px-3 py-1 text-xs font-semibold text-charcoal">
+                  Spectacle Frame
+                </span>
+                <span class="text-sm font-bold text-optical">Starts from ₹499</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-espresso">Everyday Value Spectacles</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Clean, lightweight frames built for comfortable all-day wear at home, work, or college without stretching your budget.
+              </p>
+              <dl class="mt-4 space-y-2 border-t border-espresso/10 pt-4 text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Best For</dt>
+                  <dd class="font-semibold text-espresso text-right">Daily wear &amp; value</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Fit &amp; Feel</dt>
+                  <dd class="font-semibold text-espresso text-right">Balanced &amp; easy-care</dd>
+                </div>
+              </dl>
+            </div>
+            <a href="#appointment-form"
+               class="mt-6 inline-flex items-center justify-between rounded-xl bg-alabaster hover:bg-opticalSoft px-4 py-3 text-xs sm:text-sm font-semibold text-espresso transition-colors">
+              <span>Ask About ₹499 Frames</span>
+              <span class="text-optical">→</span>
+            </a>
+          </article>
+
+          <!-- Frame Card 2: Ray-Ban -->
+          <article data-category="frames"
+                   class="catalogue-card rounded-3xl bg-white border border-espresso/10 p-6 shadow-card hover:border-optical/40 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="rounded-full bg-opticalSoft px-3 py-1 text-xs font-semibold text-opticalDark">
+                  Branded Frame
+                </span>
+                <span class="text-xs font-bold uppercase tracking-wider text-goldAccent">Signature Style</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-espresso">Ray-Ban Spectacles</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Recognized worldwide for sharp character, dependable hinges, and versatile silhouettes that transition effortlessly from office to evening.
+              </p>
+              <dl class="mt-4 space-y-2 border-t border-espresso/10 pt-4 text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Best For</dt>
+                  <dd class="font-semibold text-espresso text-right">Timeless style &amp; structure</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Craft</dt>
+                  <dd class="font-semibold text-espresso text-right">Structured acetate &amp; metal</dd>
+                </div>
+              </dl>
+            </div>
+            <a href="#appointment-form"
+               class="mt-6 inline-flex items-center justify-between rounded-xl bg-alabaster hover:bg-opticalSoft px-4 py-3 text-xs sm:text-sm font-semibold text-espresso transition-colors">
+              <span>Check Ray-Ban Availability</span>
+              <span class="text-optical">→</span>
+            </a>
+          </article>
+
+          <!-- Frame Card 3: Vogue -->
+          <article data-category="frames"
+                   class="catalogue-card rounded-3xl bg-white border border-espresso/10 p-6 shadow-card hover:border-optical/40 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="rounded-full bg-opticalSoft px-3 py-1 text-xs font-semibold text-opticalDark">
+                  Branded Frame
+                </span>
+                <span class="text-xs font-bold uppercase tracking-wider text-goldAccent">Fashion Forward</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-espresso">Vogue Eyewear</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Refined contours, contemporary accents, and flattering proportions designed for expressiveness and everyday poise.
+              </p>
+              <dl class="mt-4 space-y-2 border-t border-espresso/10 pt-4 text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Best For</dt>
+                  <dd class="font-semibold text-espresso text-right">Modern elegance &amp; detail</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Fit &amp; Feel</dt>
+                  <dd class="font-semibold text-espresso text-right">Sleek &amp; lightweight</dd>
+                </div>
+              </dl>
+            </div>
+            <a href="#appointment-form"
+               class="mt-6 inline-flex items-center justify-between rounded-xl bg-alabaster hover:bg-opticalSoft px-4 py-3 text-xs sm:text-sm font-semibold text-espresso transition-colors">
+              <span>Explore Vogue Collection</span>
+              <span class="text-optical">→</span>
+            </a>
+          </article>
+
+          <!-- Lens Card 4: Blue Block Spectacle Combo -->
+          <article id="lenses" data-category="lenses"
+                   class="catalogue-card rounded-3xl bg-white border border-optical/30 p-6 shadow-card hover:border-optical transition-all flex flex-col justify-between">
+            <div>
+              <div class="mb-4 overflow-hidden rounded-2xl border border-espresso/10 bg-alabaster">
+                <img src="https://sl.bing.net/d7Jtm1XvSiy"
+                     alt="Blue block lenses and spectacles at Devdatta Opticals in Katraj Square"
+                     loading="lazy"
+                     onerror="this.onerror=null;this.src='https://placehold.co/640x320/E6F1F2/0F4349?text=Blue+Block+Lenses+%26+Spectacles';"
+                     class="h-40 w-full object-cover transition-transform duration-300 hover:scale-[1.02]" />
+              </div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="rounded-full bg-optical text-white px-3 py-1 text-xs font-semibold">
+                  Brand Lenses &amp; Blue Block
+                </span>
+                <span class="text-sm font-bold text-opticalDark">Starts from ₹799</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-espresso">Blue Block Glasses + Spectacles</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Complete blue block glasses with spectacles starting at ₹799—built for extended screen hours, indoor lighting, and reduced digital fatigue.
+              </p>
+              <dl class="mt-4 space-y-2 border-t border-espresso/10 pt-4 text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Best For</dt>
+                  <dd class="font-semibold text-espresso text-right">Screen protection &amp; comfort</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Protection</dt>
+                  <dd class="font-semibold text-espresso text-right">High-energy blue light filter</dd>
+                </div>
+              </dl>
+            </div>
+            <a href="#appointment-form"
+               class="mt-6 inline-flex items-center justify-between rounded-xl bg-opticalSoft hover:bg-optical/20 px-4 py-3 text-xs sm:text-sm font-semibold text-opticalDark transition-colors">
+              <span>Book ₹799 Blue Block Combo</span>
+              <span>→</span>
+            </a>
+          </article>
+
+          <!-- Lens Card 5: Kodak -->
+          <article data-category="lenses"
+                   class="catalogue-card rounded-3xl bg-white border border-espresso/10 p-6 shadow-card hover:border-optical/40 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="rounded-full bg-alabaster px-3 py-1 text-xs font-semibold text-charcoal">
+                  Branded Lens
+                </span>
+                <span class="text-xs font-semibold text-optical">Clarity &amp; Coating</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-espresso">Kodak Lenses</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Precision-engineered lenses trusted for crisp contrast, anti-reflective comfort, and reliable UV &amp; screen protection.
+              </p>
+              <dl class="mt-4 space-y-2 border-t border-espresso/10 pt-4 text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Best For</dt>
+                  <dd class="font-semibold text-espresso text-right">Sharp vision &amp; glare control</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Benefit</dt>
+                  <dd class="font-semibold text-espresso text-right">Clean optical definition</dd>
+                </div>
+              </dl>
+            </div>
+            <a href="#appointment-form"
+               class="mt-6 inline-flex items-center justify-between rounded-xl bg-alabaster hover:bg-opticalSoft px-4 py-3 text-xs sm:text-sm font-semibold text-espresso transition-colors">
+              <span>Consult on Kodak Lenses</span>
+              <span class="text-optical">→</span>
+            </a>
+          </article>
+
+          <!-- Lens Card 6: Zeiss -->
+          <article data-category="lenses"
+                   class="catalogue-card rounded-3xl bg-white border border-espresso/10 p-6 shadow-card hover:border-optical/40 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="rounded-full bg-alabaster px-3 py-1 text-xs font-semibold text-charcoal">
+                  Branded Lens
+                </span>
+                <span class="text-xs font-semibold text-optical">Optical Engineering</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-espresso">Zeiss Lenses</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Renowned optical precision delivering edge-to-edge clarity, reduced reflections, and comfortable focus across daily environments.
+              </p>
+              <dl class="mt-4 space-y-2 border-t border-espresso/10 pt-4 text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Best For</dt>
+                  <dd class="font-semibold text-espresso text-right">High-precision clarity &amp; drive</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Benefit</dt>
+                  <dd class="font-semibold text-espresso text-right">Anti-reflective &amp; UV care</dd>
+                </div>
+              </dl>
+            </div>
+            <a href="#appointment-form"
+               class="mt-6 inline-flex items-center justify-between rounded-xl bg-alabaster hover:bg-opticalSoft px-4 py-3 text-xs sm:text-sm font-semibold text-espresso transition-colors">
+              <span>Consult on Zeiss Lenses</span>
+              <span class="text-optical">→</span>
+            </a>
+          </article>
+
+          <!-- Lens Card 7: Crizal -->
+          <article data-category="lenses"
+                   class="catalogue-card rounded-3xl bg-white border border-espresso/10 p-6 shadow-card hover:border-optical/40 transition-all flex flex-col justify-between md:col-span-2 lg:col-span-1">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="rounded-full bg-alabaster px-3 py-1 text-xs font-semibold text-charcoal">
+                  Branded Lens
+                </span>
+                <span class="text-xs font-semibold text-optical">Glare &amp; Smudge Defense</span>
+              </div>
+              <h3 class="font-serif text-2xl font-bold text-espresso">Crizal Lenses</h3>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Built to resist everyday reflections, smudges, and light wear so your lenses stay clearer for longer through work and travel.
+              </p>
+              <dl class="mt-4 space-y-2 border-t border-espresso/10 pt-4 text-xs sm:text-sm">
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Best For</dt>
+                  <dd class="font-semibold text-espresso text-right">Glare reduction &amp; easy cleaning</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-muted">Benefit</dt>
+                  <dd class="font-semibold text-espresso text-right">UV &amp; blue-violet protection</dd>
+                </div>
+              </dl>
+            </div>
+            <a href="#appointment-form"
+               class="mt-6 inline-flex items-center justify-between rounded-xl bg-alabaster hover:bg-opticalSoft px-4 py-3 text-xs sm:text-sm font-semibold text-espresso transition-colors">
+              <span>Consult on Crizal Lenses</span>
+              <span class="text-optical">→</span>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4B. Spectacles Anatomy & Fit Guide Diagram Section -->
+    <section id="spectacles-diagram" class="py-14 sm:py-20 bg-ivory border-t border-espresso/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-optical">Spectacles Anatomy &amp; Fit Guide</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">
+            How every part of a spectacle frame supports comfort &amp; clarity
+          </h2>
+          <p class="text-muted text-sm sm:text-base mt-2 leading-relaxed">
+            Tap any hotspot on the diagram or select a part tab below to see how each element works—from everyday spectacles starting at ₹499 and blue-block combos starting at ₹799 to Ray-Ban &amp; Vogue frames and Kodak, Zeiss &amp; Crizal lenses.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left Column: Interactive Spectacles Diagram + Part Tabs -->
+          <div class="lg:col-span-7 rounded-3xl bg-white border border-espresso/10 p-5 sm:p-7 shadow-editorial space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-espresso/10">
+              <div>
+                <span class="text-xs font-semibold uppercase tracking-wider text-optical">Interactive Frame Blueprint</span>
+                <h3 class="font-serif text-2xl font-bold text-espresso mt-0.5">
+                  Spectacles &amp; Lens Anatomy
+                </h3>
+              </div>
+              <span class="rounded-full bg-alabaster px-3 py-1 text-xs font-semibold text-charcoal">
+                Click Hotspot or Tab
+              </span>
+            </div>
+
+            <!-- Annotated Spectacles SVG Diagram -->
+            <div class="rounded-2xl bg-gradient-to-br from-alabaster via-ivory to-opticalSoft/60 border border-espresso/10 p-3 sm:p-5">
+              <svg id="anatomy-svg" class="w-full h-auto max-h-[340px]" viewBox="0 0 640 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive diagram of spectacle parts: Lens or Blue-Block Coating, Bridge, Rim or Frame Front, Temple or Arm, and Nose Pads">
+                <!-- Background guide lines -->
+                <line x1="36" y1="258" x2="604" y2="258" stroke="#1C1917" stroke-opacity="0.08" stroke-dasharray="4 6" />
+                <text x="320" y="282" text-anchor="middle" fill="#665F59" font-size="11.5" font-weight="500" font-family="Plus Jakarta Sans, sans-serif">
+                  Devdatta Opticals • Custom Frame &amp; Lens Fitting at Katraj Square
+                </text>
+
+                <!-- Temple / Arm (Left & Right fold-back arms) -->
+                <g class="anatomy-group transition-opacity duration-200" data-part-group="temple">
+                  <path d="M98 112L54 166C48 174 52 186 62 188L116 196" stroke="#2E2926" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M542 112L586 166C592 174 588 186 578 188L524 196" stroke="#2E2926" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+                  <!-- Temple hinge pins -->
+                  <circle cx="98" cy="112" r="4" fill="#B58938" />
+                  <circle cx="542" cy="112" r="4" fill="#B58938" />
+                </g>
+
+                <!-- Lens / Blue-Block Coating (Inner lens surface & blue-light shimmer) -->
+                <g class="anatomy-group transition-opacity duration-200" data-part-group="lens">
+                  <rect x="122" y="84" width="164" height="104" rx="28" fill="#165B63" fill-opacity="0.14" />
+                  <rect x="354" y="84" width="164" height="104" rx="28" fill="#165B63" fill-opacity="0.14" />
+                  <!-- Subtle blue-block & anti-reflective light reflections -->
+                  <line x1="154" y1="104" x2="196" y2="164" stroke="#165B63" stroke-width="3" stroke-linecap="round" opacity="0.45" />
+                  <line x1="174" y1="100" x2="208" y2="148" stroke="#165B63" stroke-width="2" stroke-linecap="round" opacity="0.3" />
+                  <line x1="386" y1="104" x2="428" y2="164" stroke="#165B63" stroke-width="3" stroke-linecap="round" opacity="0.45" />
+                  <line x1="406" y1="100" x2="440" y2="148" stroke="#165B63" stroke-width="2" stroke-linecap="round" opacity="0.3" />
+                </g>
+
+                <!-- Rim / Frame Front (Outer frame rims & endpieces) -->
+                <g class="anatomy-group transition-opacity duration-200" data-part-group="rim">
+                  <rect x="116" y="78" width="176" height="116" rx="32" stroke="#1C1917" stroke-width="8" />
+                  <rect x="348" y="78" width="176" height="116" rx="32" stroke="#1C1917" stroke-width="8" />
+                  <path d="M84 110H116M524 110H556" stroke="#1C1917" stroke-width="7" stroke-linecap="round" />
+                </g>
+
+                <!-- Bridge (Center connector between rims) -->
+                <g class="anatomy-group transition-opacity duration-200" data-part-group="bridge">
+                  <path d="M292 122C308 108 332 108 348 122" stroke="#1C1917" stroke-width="8" stroke-linecap="round" />
+                  <path d="M294 134C309 122 331 122 346 134" stroke="#B58938" stroke-width="2.5" stroke-linecap="round" />
+                </g>
+
+                <!-- Nose Pads (Resting pads near bridge/inner rims) -->
+                <g class="anatomy-group transition-opacity duration-200" data-part-group="nosepads">
+                  <ellipse cx="284" cy="154" rx="7" ry="15" transform="rotate(-14 284 154)" fill="#E6F1F2" stroke="#165B63" stroke-width="3" />
+                  <ellipse cx="356" cy="154" rx="7" ry="15" transform="rotate(14 356 154)" fill="#E6F1F2" stroke="#165B63" stroke-width="3" />
+                  <path d="M292 142L286 146M348 142L354 146" stroke="#165B63" stroke-width="2.5" stroke-linecap="round" />
+                </g>
+
+                <!-- Callout Leader Lines & Interactive Hotspots -->
+                <!-- 1. Rim / Frame Front -->
+                <g class="diagram-hotspot cursor-pointer" data-part="rim" role="button" tabindex="0" aria-label="Inspect Rim or Frame Front">
+                  <line x1="168" y1="78" x2="145" y2="38" stroke="#165B63" stroke-width="2" stroke-dasharray="3 3" />
+                  <circle cx="145" cy="38" r="15" fill="#165B63" />
+                  <circle cx="145" cy="38" r="19" stroke="#165B63" stroke-width="1.5" stroke-opacity="0.35" />
+                  <text x="145" y="42" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">1</text>
+                </g>
+
+                <!-- 2. Bridge -->
+                <g class="diagram-hotspot cursor-pointer" data-part="bridge" role="button" tabindex="0" aria-label="Inspect Bridge">
+                  <line x1="320" y1="112" x2="320" y2="38" stroke="#165B63" stroke-width="2" stroke-dasharray="3 3" />
+                  <circle cx="320" cy="38" r="15" fill="#1C1917" />
+                  <circle cx="320" cy="38" r="19" stroke="#1C1917" stroke-width="1.5" stroke-opacity="0.25" />
+                  <text x="320" y="42" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">2</text>
+                </g>
+
+                <!-- 3. Lens / Blue-Block Coating -->
+                <g class="diagram-hotspot cursor-pointer" data-part="lens" role="button" tabindex="0" aria-label="Inspect Lens and Blue-Block Coating">
+                  <line x1="452" y1="116" x2="495" y2="38" stroke="#165B63" stroke-width="2" stroke-dasharray="3 3" />
+                  <circle cx="495" cy="38" r="15" fill="#165B63" />
+                  <circle cx="495" cy="38" r="19" stroke="#165B63" stroke-width="1.5" stroke-opacity="0.35" />
+                  <text x="495" y="42" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">3</text>
+                </g>
+
+                <!-- 4. Temple / Arm -->
+                <g class="diagram-hotspot cursor-pointer" data-part="temple" role="button" tabindex="0" aria-label="Inspect Temple or Arm">
+                  <line x1="72" y1="186" x2="96" y2="232" stroke="#165B63" stroke-width="2" stroke-dasharray="3 3" />
+                  <circle cx="96" cy="232" r="15" fill="#1C1917" />
+                  <circle cx="96" cy="232" r="19" stroke="#1C1917" stroke-width="1.5" stroke-opacity="0.25" />
+                  <text x="96" y="236" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">4</text>
+                </g>
+
+                <!-- 5. Nose Pads -->
+                <g class="diagram-hotspot cursor-pointer" data-part="nosepads" role="button" tabindex="0" aria-label="Inspect Nose Pads">
+                  <line x1="358" y1="164" x2="415" y2="232" stroke="#165B63" stroke-width="2" stroke-dasharray="3 3" />
+                  <circle cx="415" cy="232" r="15" fill="#165B63" />
+                  <circle cx="415" cy="232" r="19" stroke="#165B63" stroke-width="1.5" stroke-opacity="0.35" />
+                  <text x="415" y="236" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">5</text>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Interactive Part Tabs -->
+            <div role="tablist" aria-label="Spectacles Anatomy Parts" class="flex flex-wrap gap-2">
+              <button type="button" role="tab" aria-selected="false" data-part="rim"
+                      class="anatomy-tab rounded-xl bg-alabaster hover:bg-opticalSoft text-charcoal px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all">
+                1. Rim / Frame Front
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-part="bridge"
+                      class="anatomy-tab rounded-xl bg-alabaster hover:bg-opticalSoft text-charcoal px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all">
+                2. Bridge
+              </button>
+              <button type="button" role="tab" aria-selected="true" data-part="lens"
+                      class="anatomy-tab rounded-xl bg-optical text-white px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all">
+                3. Lens / Blue-Block Coating
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-part="temple"
+                      class="anatomy-tab rounded-xl bg-alabaster hover:bg-opticalSoft text-charcoal px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all">
+                4. Temple / Arm
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-part="nosepads"
+                      class="anatomy-tab rounded-xl bg-alabaster hover:bg-opticalSoft text-charcoal px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all">
+                5. Nose Pads
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Detailed Explanation & Fit Guidance Card -->
+          <div class="lg:col-span-5 rounded-3xl bg-white border border-espresso/10 p-6 sm:p-8 shadow-card space-y-5">
+            <div class="flex items-center justify-between gap-2">
+              <span id="anatomy-badge" class="rounded-full bg-opticalSoft px-3 py-1 text-xs font-bold uppercase tracking-wider text-opticalDark">
+                Part 3 • Optical Core
+              </span>
+              <span id="anatomy-pricing-tag" class="text-xs font-bold text-optical">
+                Blue Block from ₹799
+              </span>
+            </div>
+
+            <div>
+              <h3 id="anatomy-title" class="font-serif text-2xl sm:text-3xl font-bold text-espresso">
+                Lens / Blue-Block Coating
+              </h3>
+              <p id="anatomy-role" class="text-sm text-muted mt-2 leading-relaxed">
+                Lenses bend light cleanly for sharp vision while protective coatings help filter high-energy blue light from screens, cut glare, and resist smudges during daily wear.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-alabaster/90 border border-espresso/10 p-4 space-y-3 text-xs sm:text-sm">
+              <div>
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-muted">Fit &amp; Comfort Impact</span>
+                <p id="anatomy-fit" class="font-medium text-espresso mt-0.5 leading-relaxed">
+                  Helps ease digital eye fatigue during long phone, laptop, and indoor lighting hours while keeping vision crisp.
+                </p>
+              </div>
+              <div class="pt-2.5 border-t border-espresso/10">
+                <span class="block text-[11px] font-bold uppercase tracking-wider text-optical">At Devdatta Opticals</span>
+                <p id="anatomy-offer" class="font-medium text-charcoal mt-0.5 leading-relaxed">
+                  Blue block glasses with spectacles start from ₹799, and we also offer branded lenses from Kodak, Zeiss, and Crizal.
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-1 flex flex-col sm:flex-row gap-3">
+              <a href="#appointment-form"
+                 class="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-espresso hover:bg-charcoal text-ivory px-4 py-3 text-xs sm:text-sm font-semibold transition-colors">
+                <span>Book Free Eye Testing &amp; Fitting</span>
+                <span>→</span>
+              </a>
+              <a href="tel:7030910707"
+                 class="inline-flex items-center justify-center gap-1.5 rounded-xl border border-espresso/15 bg-white hover:bg-alabaster px-4 py-3 text-xs sm:text-sm font-semibold text-espresso transition-colors">
+                <span>Call 7030910707</span>
+              </a>
+            </div>
+            <p class="text-xs font-semibold text-opticalDark">
+              ✓ Eye testing is 100% FREE at Devdatta Opticals, Katraj Square.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Visit Us, Find Us on Google & Appointment Inquiry -->
+    <section id="visit-us" class="bg-alabaster border-t border-espresso/10 py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-optical">Visit Devdatta Opticals</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">
+            Find us at Katraj Square
+          </h2>
+          <p class="text-muted text-sm sm:text-base mt-2">
+            Conveniently located near Katraj Bhaji Mandai in Bhalerao Building. Call ahead, copy our address or numbers, or request a fitting slot below.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left Column: Address, Contact Numbers & Find Us on Google Card -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="rounded-3xl bg-white border border-espresso/10 p-6 sm:p-8 shadow-card space-y-6">
+
+              <!-- Exact Address Block -->
+              <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-6 border-b border-espresso/10">
+                <div class="flex items-start gap-3.5">
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-opticalSoft text-optical mt-0.5">
+                    <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-muted">Shop Address</h3>
+                    <p id="shop-address" class="text-base sm:text-lg font-semibold text-espresso mt-1">
+                      Devdatta Opticals, Bhalerao Building, near Katraj Bhaji Mandai, Katraj Square
+                    </p>
+                    <p class="text-xs sm:text-sm text-muted mt-1">
+                      Hours: Monday – Sunday, 10:00 AM – 9:30 PM (Call to confirm holiday timings)
+                    </p>
+                  </div>
+                </div>
+
+                <button type="button" data-copy-text="Devdatta Opticals, Bhalerao Building, near Katraj Bhaji Mandai, Katraj Square"
+                        class="copy-btn shrink-0 inline-flex items-center gap-1.5 rounded-xl border border-espresso/15 bg-alabaster hover:bg-opticalSoft px-3.5 py-2 text-xs font-semibold text-espresso transition-colors self-start">
+                  <svg class="h-4 w-4 text-optical" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                  <span>Copy Address</span>
+                </button>
+              </div>
+
+              <!-- Phone Numbers Block -->
+              <div class="pb-6 border-b border-espresso/10">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-muted mb-3">Contact Numbers</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+
+                  <!-- Number 1 -->
+                  <div class="rounded-2xl bg-alabaster/80 border border-espresso/10 p-4 flex items-center justify-between gap-2">
+                    <div>
+                      <span class="block text-xs text-muted">Primary Line</span>
+                      <a href="tel:7030910707" class="text-lg font-bold text-espresso hover:text-optical transition-colors">
+                        7030910707
+                      </a>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <a href="tel:7030910707" title="Call 7030910707"
+                         class="rounded-xl bg-optical text-white px-3 py-2 text-xs font-semibold hover:bg-opticalDark transition-colors">
+                        Call
+                      </a>
+                      <button type="button" data-copy-text="7030910707" title="Copy 7030910707"
+                              class="copy-btn rounded-xl border border-espresso/15 bg-white hover:bg-opticalSoft px-2.5 py-2 text-xs font-semibold text-charcoal transition-colors">
+                        Copy
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Number 2 -->
+                  <div class="rounded-2xl bg-alabaster/80 border border-espresso/10 p-4 flex items-center justify-between gap-2">
+                    <div>
+                      <span class="block text-xs text-muted">Secondary Line</span>
+                      <a href="tel:9156121717" class="text-lg font-bold text-espresso hover:text-optical transition-colors">
+                        9156121717
+                      </a>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <a href="tel:9156121717" title="Call 9156121717"
+                         class="rounded-xl bg-optical text-white px-3 py-2 text-xs font-semibold hover:bg-opticalDark transition-colors">
+                        Call
+                      </a>
+                      <button type="button" data-copy-text="9156121717" title="Copy 9156121717"
+                              class="copy-btn rounded-xl border border-espresso/15 bg-white hover:bg-opticalSoft px-2.5 py-2 text-xs font-semibold text-charcoal transition-colors">
+                        Copy
+                      </button>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Find Us on Google Interactive Directions Card -->
+              <div class="rounded-2xl bg-gradient-to-br from-opticalSoft/70 via-ivory to-alabaster border border-optical/25 p-5">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                  <div class="flex items-center gap-2.5">
+                    <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white text-optical border border-optical/20 font-bold text-sm shadow-sm">
+                      G
+                    </span>
+                    <div>
+                      <span class="inline-block rounded-full bg-white/90 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-opticalDark border border-optical/15">
+                        Google Location Link • Devdatta Opticals
+                      </span>
+                      <h3 class="font-serif text-xl font-bold text-espresso mt-0.5">
+                        Katraj Square Landmark Guide
+                      </h3>
+                    </div>
+                  </div>
+                  <a href="https://share.google/CHk6ybQL42zEWCcun"
+                     target="_blank" rel="noopener noreferrer"
+                     aria-label="Open Google location listing for Devdatta Opticals"
+                     class="text-xs font-semibold text-optical hover:underline self-start sm:self-center">
+                    Google Location Link ↗
+                  </a>
+                </div>
+
+                <!-- Clean Architectural/Landmark Diagram (Inline SVG) -->
+                <div class="rounded-xl bg-white/90 border border-espresso/10 p-4 mb-4">
+                  <svg class="w-full h-36" viewBox="0 0 520 140" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Landmark directions to Devdatta Opticals near Katraj Bhaji Mandai at Katraj Square">
+                    <!-- Main road -->
+                    <path d="M20 72H500" stroke="#E5DEC9" stroke-width="18" stroke-linecap="round" />
+                    <path d="M20 72H500" stroke="#B58938" stroke-width="1.5" stroke-dasharray="8 8" />
+                    <!-- Cross road -->
+                    <path d="M260 15V128" stroke="#E5DEC9" stroke-width="14" stroke-linecap="round" />
+
+                    <!-- Landmark 1: Katraj Bhaji Mandai -->
+                    <rect x="44" y="20" width="142" height="32" rx="8" fill="#F3EFE8" stroke="#1C1917" stroke-opacity="0.15" />
+                    <text x="115" y="40" text-anchor="middle" fill="#2E2926" font-size="11" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Near Katraj Bhaji Mandai</text>
+
+                    <!-- Landmark 2: Katraj Square -->
+                    <circle cx="260" cy="72" r="14" fill="#1C1917" />
+                    <text x="260" y="106" text-anchor="middle" fill="#665F59" font-size="11" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">Katraj Square</text>
+
+                    <!-- Destination Pin: Devdatta Opticals (Bhalerao Building) -->
+                    <rect x="315" y="16" width="172" height="38" rx="10" fill="#165B63" />
+                    <text x="401" y="32" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Devdatta Opticals</text>
+                    <text x="401" y="46" text-anchor="middle" fill="#E6F1F2" font-size="10" font-family="Plus Jakarta Sans, sans-serif">Bhalerao Building</text>
+                    <path d="M392 54L401 66L410 54H392Z" fill="#165B63" />
+                  </svg>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                  <a href="https://share.google/CHk6ybQL42zEWCcun"
+                     target="_blank" rel="noopener noreferrer"
+                     aria-label="Open Devdatta Opticals Google location and directions"
+                     class="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-optical px-4 py-3 text-sm font-semibold text-white hover:bg-opticalDark transition-colors shadow-sm">
+                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                    </svg>
+                    <span>Open Google Location &amp; Directions</span>
+                  </a>
+
+                  <a href="https://share.google/CHk6ybQL42zEWCcun"
+                     target="_blank" rel="noopener noreferrer"
+                     aria-label="Quick Google location link for Devdatta Opticals"
+                     class="inline-flex items-center justify-center gap-2 rounded-xl border border-espresso/15 bg-white hover:bg-alabaster px-4 py-3 text-sm font-semibold text-espresso transition-colors">
+                    <span>Devdatta Opticals on Google</span>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Right Column: Appointment / Inquiry Form -->
+          <div id="appointment-form" class="lg:col-span-5">
+            <div class="rounded-3xl bg-white border border-espresso/10 p-6 sm:p-8 shadow-editorial">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-optical">Quick Inquiry &amp; Fitting</span>
+                <span class="rounded-full bg-opticalSoft px-3 py-1 text-xs font-bold text-opticalDark">Free Eye Testing</span>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso mt-1">
+                Book free eye testing or ask a question
+              </h3>
+              <p class="text-sm text-muted mt-1.5">
+                Eye testing is FREE at our shop. Looking for spectacles from ₹499, blue block combos from ₹799, or Ray-Ban, Vogue, Kodak, Zeiss &amp; Crizal options? Leave your details below.
+              </p>
+
+              <form id="inquiry-form" class="mt-6 space-y-4" novalidate>
+                <div>
+                  <label for="customer-name" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1.5">
+                    Your Name *
+                  </label>
+                  <input id="customer-name" name="name" type="text" required placeholder="e.g., Rohan Deshmukh"
+                         class="w-full rounded-xl border border-espresso/15 bg-ivory px-4 py-3 text-sm text-espresso placeholder:text-muted/70 focus:border-optical focus:bg-white focus:outline-none transition-colors" />
+                </div>
+
+                <div>
+                  <label for="customer-phone" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1.5">
+                    Phone Number *
+                  </label>
+                  <input id="customer-phone" name="phone" type="tel" required placeholder="10-digit mobile number"
+                         class="w-full rounded-xl border border-espresso/15 bg-ivory px-4 py-3 text-sm text-espresso placeholder:text-muted/70 focus:border-optical focus:bg-white focus:outline-none transition-colors" />
+                </div>
+
+                <div>
+                  <label for="inquiry-interest" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1.5">
+                    What are you interested in?
+                  </label>
+                  <select id="inquiry-interest" name="interest"
+                          class="w-full rounded-xl border border-espresso/15 bg-ivory px-4 py-3 text-sm text-espresso focus:border-optical focus:bg-white focus:outline-none transition-colors">
+                    <option value="Free Eye Testing & Frame Fitting">Free Eye Testing &amp; Frame Fitting</option>
+                    <option value="Spectacles starting from ₹499">Spectacles starting from ₹499</option>
+                    <option value="Blue Block glasses with spectacles from ₹799">Blue Block glasses with spectacles from ₹799</option>
+                    <option value="Ray-Ban & Vogue branded frames">Ray-Ban &amp; Vogue branded frames</option>
+                    <option value="Kodak, Zeiss or Crizal lenses">Kodak, Zeiss or Crizal lenses</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="inquiry-notes" class="block text-xs font-semibold uppercase tracking-wider text-charcoal mb-1.5">
+                    Preferred Time or Note (Optional)
+                  </label>
+                  <textarea id="inquiry-notes" name="notes" rows="2" placeholder="e.g., Visiting around 5 PM near Katraj Bhaji Mandai"
+                            class="w-full rounded-xl border border-espresso/15 bg-ivory px-4 py-2.5 text-sm text-espresso placeholder:text-muted/70 focus:border-optical focus:bg-white focus:outline-none transition-colors"></textarea>
+                </div>
+
+                <p id="form-error" class="hidden text-xs font-medium text-red-700 bg-red-50 border border-red-200 rounded-xl px-3.5 py-2.5"></p>
+
+                <button type="submit"
+                        class="w-full rounded-xl bg-optical hover:bg-opticalDark text-white font-semibold text-sm py-3.5 px-5 shadow-float transition-all">
+                  Confirm Inquiry Request
+                </button>
+              </form>
+
+              <!-- Instant Confirmation Feedback Panel -->
+              <div id="form-confirmation" class="hidden mt-6 rounded-2xl bg-opticalSoft/80 border border-optical/30 p-5 space-y-3">
+                <div class="flex items-start gap-3">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-optical text-white mt-0.5">
+                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h4 class="text-sm font-bold text-opticalDark">Inquiry Noted for Devdatta Opticals</h4>
+                    <p id="confirmation-summary" class="text-xs sm:text-sm text-charcoal mt-1 leading-relaxed"></p>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-optical/15 text-xs">
+                  <span class="text-muted">Need immediate help? Call <a href="tel:7030910707" class="font-semibold text-opticalDark underline">7030910707</a> or <a href="tel:9156121717" class="font-semibold text-opticalDark underline">9156121717</a></span>
+                  <button id="reset-inquiry-btn" type="button" class="font-semibold text-opticalDark hover:underline">
+                    Send another
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="bg-espresso text-ivory pt-14 pb-10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+
+        <!-- Brand & Location -->
+        <div class="lg:col-span-2 space-y-3">
+          <div class="flex items-center gap-2.5">
+            <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-optical text-white">
+              <svg class="h-5 w-5" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="8" cy="14" r="5" />
+                <circle cx="20" cy="14" r="5" />
+                <path d="M13 14h2" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="font-serif text-2xl font-bold tracking-tight">Devdatta Opticals</span>
+          </div>
+          <p class="text-sm text-ivory/75 max-w-md leading-relaxed">
+            Katraj Square, near Katraj Bhaji Mandai, Bhalerao Building. Offering spectacles from ₹499, blue block glasses with spectacles from ₹799, Ray-Ban &amp; Vogue frames, and Kodak, Zeiss &amp; Crizal lenses.
+          </p>
+          <div class="pt-1">
+            <a href="https://share.google/CHk6ybQL42zEWCcun"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Google location link for Devdatta Opticals"
+               class="inline-flex items-center gap-1.5 text-xs font-semibold text-opticalSoft hover:underline">
+              <span>Google Location — Devdatta Opticals</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pricing & Brands -->
+        <div class="space-y-2.5 text-sm">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-ivory/60">Highlights</h3>
+          <ul class="space-y-2 text-ivory/85">
+            <li><strong class="text-white">Free Eye Testing</strong> available in-store</li>
+            <li>Spectacles starting from <strong class="text-white">₹499</strong></li>
+            <li>Blue Block + Spectacles from <strong class="text-white">₹799</strong></li>
+            <li>Frames: <strong class="text-white">Ray-Ban</strong> &amp; <strong class="text-white">Vogue</strong></li>
+            <li>Lenses: <strong class="text-white">Kodak</strong>, <strong class="text-white">Zeiss</strong> &amp; <strong class="text-white">Crizal</strong></li>
+          </ul>
+        </div>
+
+        <!-- Contact Numbers -->
+        <div class="space-y-2.5 text-sm">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-ivory/60">Contact Us</h3>
+          <p class="text-ivory/85 leading-relaxed">
+            Bhalerao Building, near Katraj Bhaji Mandai, Katraj Square
+          </p>
+          <div class="space-y-1.5 pt-1">
+            <a href="tel:7030910707" class="block font-semibold text-opticalSoft hover:text-white transition-colors">
+              7030910707
+            </a>
+            <a href="tel:9156121717" class="block font-semibold text-opticalSoft hover:text-white transition-colors">
+              9156121717
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ivory/60">
+        <p>© <span id="current-year">2026</span> Devdatta Opticals. All rights reserved.</p>
+        <p>Katraj Square • Near Katraj Bhaji Mandai • Bhalerao Building</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Set current year dynamically
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Toast helper for non-intrusive feedback (never uses alert/confirm)
+      const toastEl = document.getElementById('toast-banner');
+      const toastMsgEl = document.getElementById('toast-message');
+      let toastTimeout = null;
+
+      function showToast(message) {
+        if (!toastEl || !toastMsgEl) return;
+        toastMsgEl.textContent = message;
+        toastEl.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+        toastEl.classList.add('translate-y-0', 'opacity-100');
+
+        if (toastTimeout) {
+          clearTimeout(toastTimeout);
+        }
+        toastTimeout = setTimeout(() => {
+          toastEl.classList.remove('translate-y-0', 'opacity-100');
+          toastEl.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+        }, 2800);
+      }
+
+      // Copy-to-clipboard with execCommand fallback for iframe compatibility
+      function copyTextToClipboard(text) {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(text).then(
+            () => showToast(`Copied: ${text}`),
+            () => fallbackCopy(text)
+          );
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      function fallbackCopy(text) {
+        try {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = text;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'fixed';
+          tempInput.style.left = '-9999px';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          const ok = document.execCommand('copy');
+          document.body.removeChild(tempInput);
+          showToast(ok ? `Copied: ${text}` : `Ready to copy: ${text}`);
+        } catch (err) {
+          showToast(`Phone / Address: ${text}`);
+        }
+      }
+
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const value = btn.getAttribute('data-copy-text') || '';
+          if (value) {
+            copyTextToClipboard(value);
+          }
+        });
+      });
+
+      // Hero Interactive Showcase Switcher
+      const showcaseData = {
+        frames: {
+          title: 'Signature & Everyday Eyewear',
+          caption: 'Comfortable daily spectacles starting from ₹499 & designer options',
+          price: 'Spectacles from ₹499 • Blue Block combos from ₹799'
+        },
+        blueblock: {
+          title: 'Blue Block + Spectacles',
+          caption: 'Built for screens, work-from-desk routines, and digital comfort',
+          price: 'Blue Block glasses with spectacles starting from ₹799'
+        },
+        brands: {
+          title: 'Ray-Ban, Vogue & Precision Lenses',
+          caption: 'Paired with Kodak, Zeiss, and Crizal lens solutions',
+          price: 'Authentic branded frames & optical lens partners'
+        }
+      };
+
+      const showcaseTitle = document.getElementById('showcase-title');
+      const showcaseCaption = document.getElementById('showcase-caption');
+      const showcasePrice = document.getElementById('showcase-price');
+      const showcaseSvg = document.getElementById('showcase-svg');
+      const showcaseBtns = document.querySelectorAll('.showcase-btn');
+
+      showcaseBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-showcase');
+          const data = showcaseData[key];
+          if (!data) return;
+
+          showcaseBtns.forEach((b) => {
+            b.classList.remove('bg-optical', 'text-white');
+            b.classList.add('bg-alabaster', 'text-charcoal', 'hover:bg-opticalSoft');
+          });
+          btn.classList.remove('bg-alabaster', 'text-charcoal', 'hover:bg-opticalSoft');
+          btn.classList.add('bg-optical', 'text-white');
+
+          if (showcaseTitle) showcaseTitle.textContent = data.title;
+          if (showcaseCaption) showcaseCaption.textContent = data.caption;
+          if (showcasePrice) showcasePrice.textContent = data.price;
+
+          if (showcaseSvg) {
+            showcaseSvg.classList.add('scale-95');
+            setTimeout(() => showcaseSvg.classList.remove('scale-95'), 160);
+          }
+        });
+      });
+
+      // Spectacles Anatomy & Fit Guide Interactive Controller
+      const anatomyDetails = {
+        rim: {
+          badge: 'Part 1 • Frame Structure',
+          pricingTag: 'Spectacles from ₹499',
+          title: 'Rim / Frame Front',
+          role: 'The outer front housing that holds your lenses securely in place and defines the overall shape, width, and character of your spectacles.',
+          fit: 'Proper front width keeps the lenses aligned with your pupils and prevents the frame from sitting too wide or pinching at the sides.',
+          offer: 'Everyday spectacles start from ₹499, alongside branded frames from Ray-Ban and Vogue at our Katraj Square shop.'
+        },
+        bridge: {
+          badge: 'Part 2 • Center Support',
+          pricingTag: 'Balanced Nose Fit',
+          title: 'Bridge',
+          role: 'The arch connecting the left and right rims across the top of your nose, distributing weight evenly across the center of your face.',
+          fit: 'A well-matched bridge stops spectacles from sliding down the nose or pressing uncomfortably on the bridge bone.',
+          offer: 'Try different bridge shapes in-store in Bhalerao Building near Katraj Bhaji Mandai for a secure, slip-free feel.'
+        },
+        lens: {
+          badge: 'Part 3 • Optical Core',
+          pricingTag: 'Blue Block from ₹799',
+          title: 'Lens / Blue-Block Coating',
+          role: 'Lenses bend light cleanly for sharp vision while protective coatings help filter high-energy blue light from screens, cut glare, and resist smudges during daily wear.',
+          fit: 'Helps ease digital eye fatigue during long phone, laptop, and indoor lighting hours while keeping vision crisp.',
+          offer: 'Blue block glasses with spectacles start from ₹799, and we also offer branded lenses from Kodak, Zeiss, and Crizal.'
+        },
+        temple: {
+          badge: 'Part 4 • Side Stability',
+          pricingTag: 'Ray-Ban, Vogue & Daily',
+          title: 'Temple / Arm',
+          role: 'The arms extending from the frame hinges back toward and over your ears to hold the spectacles steady during movement.',
+          fit: 'Balanced temple length and gentle contour keep glasses anchored behind the ears without tight pressure behind the head.',
+          offer: 'Our team adjusts temple tension and alignment so spectacles from ₹499 up to Ray-Ban and Vogue sit comfortably.'
+        },
+        nosepads: {
+          badge: 'Part 5 • Cushioning',
+          pricingTag: 'Custom Comfort Fit',
+          title: 'Nose Pads',
+          role: 'Soft contact pads near the inner rims that rest against the sides of your nose to cushion weight and fine-tune frame height.',
+          fit: 'Fine-tuning nose pads adjusts lens distance from your eyes and helps reduce red marks or slipping during warm weather.',
+          offer: 'Visit Devdatta Opticals at Katraj Square for personalized fit checks with Kodak, Zeiss, or Crizal lenses.'
+        }
+      };
+
+      const anatomyBadge = document.getElementById('anatomy-badge');
+      const anatomyPricingTag = document.getElementById('anatomy-pricing-tag');
+      const anatomyTitle = document.getElementById('anatomy-title');
+      const anatomyRole = document.getElementById('anatomy-role');
+      const anatomyFit = document.getElementById('anatomy-fit');
+      const anatomyOffer = document.getElementById('anatomy-offer');
+      const anatomyTabs = document.querySelectorAll('.anatomy-tab');
+      const diagramHotspots = document.querySelectorAll('.diagram-hotspot');
+      const anatomyGroups = document.querySelectorAll('.anatomy-group');
+
+      function selectAnatomyPart(partKey) {
+        const info = anatomyDetails[partKey];
+        if (!info) return;
+
+        if (anatomyBadge) anatomyBadge.textContent = info.badge;
+        if (anatomyPricingTag) anatomyPricingTag.textContent = info.pricingTag;
+        if (anatomyTitle) anatomyTitle.textContent = info.title;
+        if (anatomyRole) anatomyRole.textContent = info.role;
+        if (anatomyFit) anatomyFit.textContent = info.fit;
+        if (anatomyOffer) anatomyOffer.textContent = info.offer;
+
+        anatomyTabs.forEach((tab) => {
+          const isMatch = tab.getAttribute('data-part') === partKey;
+          tab.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+          if (isMatch) {
+            tab.classList.remove('bg-alabaster', 'hover:bg-opticalSoft', 'text-charcoal');
+            tab.classList.add('bg-optical', 'text-white');
+          } else {
+            tab.classList.remove('bg-optical', 'text-white');
+            tab.classList.add('bg-alabaster', 'hover:bg-opticalSoft', 'text-charcoal');
+          }
+        });
+
+        anatomyGroups.forEach((group) => {
+          const isMatch = group.getAttribute('data-part-group') === partKey;
+          group.classList.toggle('opacity-100', isMatch);
+          group.classList.toggle('opacity-55', !isMatch);
+        });
+      }
+
+      anatomyTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const part = tab.getAttribute('data-part');
+          if (part) selectAnatomyPart(part);
+        });
+      });
+
+      diagramHotspots.forEach((spot) => {
+        spot.addEventListener('click', () => {
+          const part = spot.getAttribute('data-part');
+          if (part) selectAnatomyPart(part);
+        });
+        spot.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            const part = spot.getAttribute('data-part');
+            if (part) selectAnatomyPart(part);
+          }
+        });
+      });
+
+      // Initialize default highlight on Lens / Blue-Block Coating
+      selectAnatomyPart('lens');
+
+      // Brand & Lens Filter Tabs
+      const filterTabs = document.querySelectorAll('.filter-tab');
+      const catalogueCards = document.querySelectorAll('.catalogue-card');
+
+      filterTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const selectedFilter = tab.getAttribute('data-filter') || 'all';
+
+          filterTabs.forEach((t) => {
+            const isSelected = t === tab;
+            t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              t.classList.remove('text-charcoal', 'hover:text-espresso');
+              t.classList.add('bg-espresso', 'text-ivory');
+            } else {
+              t.classList.remove('bg-espresso', 'text-ivory');
+              t.classList.add('text-charcoal', 'hover:text-espresso');
+            }
+          });
+
+          catalogueCards.forEach((card) => {
+            const category = card.getAttribute('data-category');
+            const shouldShow = selectedFilter === 'all' || category === selectedFilter;
+            card.classList.toggle('hidden', !shouldShow);
+          });
+        });
+      });
+
+      // Appointment / Inquiry Form Handling with Instant Confirmation
+      const inquiryForm = document.getElementById('inquiry-form');
+      const formError = document.getElementById('form-error');
+      const formConfirmation = document.getElementById('form-confirmation');
+      const confirmationSummary = document.getElementById('confirmation-summary');
+      const resetInquiryBtn = document.getElementById('reset-inquiry-btn');
+
+      if (inquiryForm) {
+        inquiryForm.addEventListener('submit', (event) => {
+          event.preventDefault();
+
+          const nameInput = document.getElementById('customer-name');
+          const phoneInput = document.getElementById('customer-phone');
+          const interestSelect = document.getElementById('inquiry-interest');
+          const notesInput = document.getElementById('inquiry-notes');
+
+          const nameVal = nameInput ? nameInput.value.trim() : '';
+          const phoneVal = phoneInput ? phoneInput.value.trim() : '';
+          const interestVal = interestSelect ? interestSelect.value : 'Eyewear inquiry';
+          const notesVal = notesInput ? notesInput.value.trim() : '';
+
+          const digitsOnly = phoneVal.replace(/\D/g, '');
+
+          if (!nameVal) {
+            if (formError) {
+              formError.textContent = 'Please enter your name so we know how to address you.';
+              formError.classList.remove('hidden');
+            }
+            if (nameInput) nameInput.focus();
+            return;
+          }
+
+          if (digitsOnly.length < 10) {
+            if (formError) {
+              formError.textContent = 'Please enter a valid 10-digit phone number.';
+              formError.classList.remove('hidden');
+            }
+            if (phoneInput) phoneInput.focus();
+            return;
+          }
+
+          if (formError) {
+            formError.classList.add('hidden');
+            formError.textContent = '';
+          }
+
+          if (confirmationSummary) {
+            const notePart = notesVal ? ` Note: "${notesVal}".` : '';
+            confirmationSummary.textContent = `Thank you, ${nameVal} (${phoneVal}). We have recorded your interest in "${interestVal}" for Devdatta Opticals at Katraj Square.${notePart}`;
+          }
+
+          inquiryForm.classList.add('hidden');
+          if (formConfirmation) {
+            formConfirmation.classList.remove('hidden');
+          }
+          showToast('Inquiry confirmed for Devdatta Opticals');
+        });
+      }
+
+      if (resetInquiryBtn && inquiryForm && formConfirmation) {
+        resetInquiryBtn.addEventListener('click', () => {
+          inquiryForm.reset();
+          formConfirmation.classList.add('hidden');
+          inquiryForm.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
